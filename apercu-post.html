@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-K3687G2H"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Où se coupe le texte « voir plus » sur LinkedIn et Instagram mobile ?</title>
+    <meta name="description" content="Testez gratuitement l'aperçu exact de votre post LinkedIn, Instagram ou Facebook sur mobile avant de publier pour éviter la coupure du bouton voir plus.">
+    <style>
+        :root { --primary: #4f46e5; --primary-hover: #4338ca; --bg: #f8fafc; --card-bg: #ffffff; --text: #1e293b; --text-muted: #64748b; --border: #e2e8f0; --success: #10b981; --danger: #ef4444; }
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+        body { background-color: var(--bg); color: var(--text); line-height: 1.6; }
+        header { background: var(--card-bg); border-bottom: 1px solid var(--border); padding: 1rem 5%; display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-size: 1.5rem; font-weight: 800; color: var(--primary); text-decoration: none; }
+        .logo span { color: var(--text); }
+        .back-link { text-decoration: none; color: var(--text-muted); font-weight: 600; font-size: 0.95rem; }
+        .container { max-width: 1000px; margin: 2rem auto; padding: 0 5%; }
+        .tool-header { text-align: center; margin-bottom: 1.5rem; }
+        .tool-header h1 { font-size: 1.9rem; margin-bottom: 0.5rem; }
+        .tool-header p { color: var(--text-muted); }
+        .tabs { display: flex; justify-content: center; gap: 0.6rem; margin-bottom: 1.5rem; flex-wrap: wrap; }
+        .tab-btn { padding: 0.6rem 1.1rem; border: 2px solid var(--border); background: var(--card-bg); border-radius: 10px; font-weight: 700; font-size: 0.92rem; cursor: pointer; color: var(--text-muted); transition: all 0.2s; }
+        .tab-btn.active { border-color: var(--primary); background: var(--primary); color: white; }
+        .workspace { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; align-items: start; }
+        @media (max-width: 820px) { .workspace { grid-template-columns: 1fr; } }
+        .editor-box { background: var(--card-bg); border: 1px solid var(--border); border-radius: 16px; padding: 1.5rem; box-shadow: 0 4px 20px rgba(0,0,0,0.04); }
+        .editor-box label { display: block; font-weight: 700; margin-bottom: 0.6rem; }
+        textarea { width: 100%; height: 260px; padding: 1rem; border: 2px solid var(--border); border-radius: 10px; font-size: 1rem; line-height: 1.5; resize: vertical; outline: none; color: var(--text); transition: border-color 0.2s; }
+        textarea:focus { border-color: var(--primary); }
+        textarea.limit-exceeded { border-color: var(--danger); background-color: #fef2f2; }
+        .alert-banner { display: none; background: #fee2e2; border: 1px solid #fca5a5; color: #b91c1c; padding: 0.65rem 0.9rem; border-radius: 8px; font-size: 0.88rem; font-weight: 700; margin-top: 0.8rem; }
+        .stats-bar { display: flex; justify-content: space-between; align-items: center; margin-top: 0.8rem; font-size: 0.9rem; color: var(--text-muted); }
+        .char-count { font-weight: 700; }
+        .char-count.over { color: var(--danger); }
+        .editor-actions { display: flex; gap: 0.6rem; margin-top: 1rem; }
+        .btn-copy { flex: 1; background: var(--primary); color: white; border: none; padding: 0.75rem; border-radius: 8px; font-weight: 600; cursor: pointer; font-size: 0.95rem; transition: background 0.2s; }
+        .btn-copy:hover:not(:disabled) { background: var(--primary-hover); }
+        .btn-copy.copied { background: var(--success); }
+        .btn-copy:disabled { background: #cbd5e1; color: #64748b; cursor: not-allowed; }
+        .btn-clear { background: #f1f5f9; border: 1px solid var(--border); color: var(--text-muted); padding: 0.75rem 1rem; border-radius: 8px; font-weight: 600; cursor: pointer; }
+        .preview-wrapper { background: #e2e8f0; padding: 1.2rem; border-radius: 24px; max-width: 420px; margin: 0 auto; width: 100%; border: 4px solid #cbd5e1; }
+        .phone-header { text-align: center; font-size: 0.75rem; font-weight: 700; color: #475569; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 0.8rem; }
+        .post-card { background: #ffffff; border-radius: 12px; padding: 1rem; box-shadow: 0 2px 8px rgba(0,0,0,0.06); }
+        .author-row { display: flex; align-items: center; gap: 0.75rem; margin-bottom: 0.8rem; }
+        .avatar { width: 42px; height: 42px; border-radius: 50%; background: linear-gradient(135deg, #4f46e5, #06b6d4); color: white; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 1rem; flex-shrink: 0; }
+        .author-name { font-weight: 700; font-size: 0.95rem; color: #0f172a; }
+        .author-sub { font-size: 0.78rem; color: #64748b; }
+        .insta-placeholder { display: none; background: #f1f5f9; height: 150px; border-radius: 8px; margin-bottom: 0.8rem; align-items: center; justify-content: center; color: #94a3b8; font-size: 0.85rem; font-weight: 600; border: 1px dashed #cbd5e1; }
+        .post-body { font-size: 0.92rem; color: #1e293b; white-space: pre-wrap; word-break: break-word; line-height: 1.45; }
+        .see-more-link { color: #64748b; font-weight: 600; cursor: pointer; font-size: 0.9rem; }
+        .see-more-link:hover { text-decoration: underline; color: var(--primary); }
+        .post-footer { border-top: 1px solid #f1f5f9; margin-top: 0.9rem; padding-top: 0.6rem; display: flex; justify-content: space-around; color: #64748b; font-size: 0.8rem; font-weight: 600; }
+        .ad-slot { display: none !important; margin: 2.5rem 0; padding: 1rem; background: #f1f5f9; border: 1px dashed #cbd5e1; text-align: center; color: #94a3b8; font-size: 0.85rem; border-radius: 8px; }
+        .article-box { background: var(--card-bg); border: 1px solid var(--border); border-radius: 12px; padding: 2rem; margin-bottom: 3rem; }
+        .article-box h2 { font-size: 1.35rem; margin: 1.4rem 0 0.7rem; }
+        .article-box h2:first-child { margin-top: 0; }
+        .article-box p, .article-box li { color: var(--text-muted); margin-bottom: 0.8rem; }
+        .article-box ul { padding-left: 1.5rem; }
+        footer { background: #0f172a; color: #cbd5e1; padding: 2rem 5%; text-align: center; font-size: 0.9rem; }
+    </style>
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">Social<span>Kit</span></a>
+        <a href="index.html" class="back-link">← Retour aux outils</a>
+    </header>
+
+    <main class="container">
+        <div class="tool-header">
+            <h1>📱 Où se coupe le texte « voir plus » sur LinkedIn et Insta ?</h1>
+            <p>Testez la mise en page de votre publication sur mobile et vérifiez l'emplacement exact du bouton « voir plus ».</p>
+        </div>
+
+        <div class="tabs">
+            <button class="tab-btn active" id="tab-linkedin" onclick="setPlatform('linkedin')">💼 LinkedIn</button>
+            <button class="tab-btn" id="tab-x" onclick="setPlatform('x')">𝕏 X (Twitter)</button>
+            <button class="tab-btn" id="tab-facebook" onclick="setPlatform('facebook')">📘 Facebook</button>
+            <button class="tab-btn" id="tab-instagram" onclick="setPlatform('instagram')">📸 Instagram</button>
+        </div>
+
+        <div class="workspace">
+            <div class="editor-box">
+                <label for="postInput">Rédigez votre publication :</label>
+                <textarea id="postInput" placeholder="Écrivez votre post ici...">J'ai failli abandonner la création de contenu après 30 jours sans résultats.
+
+Puis j'ai compris une règle simple : les gens ne lisent pas vos posts s'ils ne cliquent pas sur « voir plus ».
+
+Voici les 3 erreurs qui bloquent votre visibilité :
+1. Une première phrase trop longue
+2. Des paragraphes compacts impossibles à lire sur mobile
+3. Aucun appel à l'action clair à la fin</textarea>
+                <div class="alert-banner" id="alertBanner"></div>
+                <div class="stats-bar">
+                    <span id="wordCount">0 mots</span>
+                    <span class="char-count" id="charCount">0 / 3 000 caractères</span>
+                </div>
+                <div class="editor-actions">
+                    <button class="btn-copy" id="copyBtn" onclick="copyPost()">📋 Copier le texte</button>
+                    <button class="btn-clear" onclick="clearPost()">Effacer</button>
+                </div>
+            </div>
+
+            <div class="preview-wrapper">
+                <div class="phone-header" id="phoneLabel">Aperçu Mobile — LinkedIn</div>
+                <div class="post-card">
+                    <div class="author-row">
+                        <div class="avatar">SK</div>
+                        <div>
+                            <div class="author-name" id="authorName">Créateur SocialKit</div>
+                            <div class="author-sub" id="authorSub">Créateur de contenu • 1 h • 🌐</div>
+                        </div>
+                    </div>
+                    <div class="insta-placeholder" id="instaBox">🖼️ Aperçu Photo / Carrousel Instagram</div>
+                    <div class="post-body" id="postPreview"></div>
+                    <div class="post-footer" id="postFooter">
+                        <span>👍 J'aime</span><span>💬 Commenter</span><span>🔁 Republier</span><span>✈️ Envoyer</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="ad-slot" style="display: none;">Espace Publicitaire (Bannière AdSense)</div>
+
+        <article class="article-box">
+            <h2>Les limites de caractères et de coupure sur chaque réseau social</h2>
+            <p>Chaque plateforme applique ses propres règles d'affichage sur smartphone. Connaître ces seuils permet d'éviter que votre message principal ne soit caché derrière un bouton :</p>
+            <ul>
+
+                <li><strong>Instagram (Légende) :</strong> Limite de 2 200 caractères, mais seules les 2 premières lignes (environ <strong>125 caractères</strong>) s'affichent sous la photo avant le bouton <em>« ... plus »</em>.</li>
+            </ul>
+        </article>
+    </main>
+
+    <footer><p>© 2026 SocialKit - Tous droits réservés.</p></footer>
+
+    <script>
+        let currentPlatform = 'linkedin';
+        let isExpanded = false;
+
+        const config = {
+            linkedin: { label: "Aperçu Mobile — LinkedIn", name: "Créateur SocialKit", sub: "Créateur de contenu • 1 h • 🌐", limit: 3000, cutoff: 180, more: " ...voir plus", footer: "<span>👍 J'aime</span><span>💬 Commenter</span><span>🔁 Republier</span><span>✈️ Envoyer</span>", insta: false },
+            x: { label: "Aperçu Mobile — X (Twitter)", name: "Créateur SocialKit", sub: "@socialkit • 1h", limit: 280, cutoff: 260, more: " Afficher plus", footer: "<span>💬 12</span><span>🔁 34</span><span>❤️ 189</span><span>📊 4,2 k</span>", insta: false },
+            facebook: { label: "Aperçu Mobile — Facebook", name: "Créateur SocialKit", sub: "1 h • 🌍", limit: 63206, cutoff: 140, more: " ... En voir plus", footer: "<span>👍 J'aime</span><span>💬 Commenter</span><span>↗️ Partager</span>", insta: false },
+            instagram: { label: "Aperçu Mobile — Instagram", name: "socialkit_officiel", sub: "Sponsorisé ou Publication", limit: 2200, cutoff: 125, more: " ... plus", footer: "<span>❤️ J'aime</span><span>💬 Commenter</span><span>✈️ Partager</span><span>🔖 Enregistrer</span>", insta: true }
+        };
+
+        const postInput = document.getElementById('postInput');
+        const postPreview = document.getElementById('postPreview');
+        const charCount = document.getElementById('charCount');
+        const wordCount = document.getElementById('wordCount');
+        const alertBanner = document.getElementById('alertBanner');
+        const copyBtn = document.getElementById('copyBtn');
+
+        function setPlatform(p) {
+            currentPlatform = p;
+            isExpanded = false;
+            document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+            document.getElementById('tab-' + p).classList.add('active');
+            
+            const c = config[p];
+            document.getElementById('phoneLabel').textContent = c.label;
+            document.getElementById('authorName').textContent = c.name;
+            document.getElementById('authorSub').textContent = c.sub;
+            document.getElementById('postFooter').innerHTML = c.footer;
+            document.getElementById('instaBox').style.display = c.insta ? 'flex' : 'none';
+            updatePreview();
+        }
+
+        function toggleExpand() { isExpanded = !isExpanded; updatePreview(); }
+
+        function updatePreview() {
+            const text = postInput.value;
+            const c = config[currentPlatform];
+            const isOver = text.length > c.limit;
+
+            charCount.textContent = text.length.toLocaleString('fr-FR') + " / " + c.limit.toLocaleString('fr-FR') + " caractères";
+            charCount.classList.toggle('over', isOver);
+            postInput.classList.toggle('limit-exceeded', isOver);
+
+            if (isOver) {
+                const extra = text.length - c.limit;
+                alertBanner.style.display = 'block';
+                alertBanner.textContent = "⚠️ Limite dépassée de " + extra + " caractère" + (extra > 1 ? "s" : "") + " ! Raccourcissez votre texte pour pouvoir le copier.";
+                copyBtn.disabled = true;
+                copyBtn.textContent = "🚫 Texte trop long";
+            } else {
+                alertBanner.style.display = 'none';
+                copyBtn.disabled = false;
+                copyBtn.textContent = "📋 Copier le texte";
+            }
+
+            const words = text.trim() === "" ? 0 : text.trim().split(/\s+/).length;
+            wordCount.textContent = words + (words > 1 ? " mots" : " mot");
+
+            if (text.trim() === "") { postPreview.textContent = "Votre texte apparaîtra ici en temps réel..."; return; }
+
+            if (!isExpanded && text.length > c.cutoff) {
+                const truncated = text.substring(0, c.cutoff);
+                postPreview.innerHTML = escapeHtml(truncated) + '<span class="see-more-link" onclick="toggleExpand()">' + c.more + '</span>';
+            } else if (isExpanded && text.length > c.cutoff) {
+                postPreview.innerHTML = escapeHtml(text) + '<br><span class="see-more-link" onclick="toggleExpand()">Réduire l\'aperçu</span>';
+            } else {
+                postPreview.textContent = text;
+            }
+        }
+
+        function escapeHtml(str) { return str.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;"); }
+
+        function copyPost() {
+            navigator.clipboard.writeText(postInput.value).then(function() {
+                copyBtn.textContent = 'Texte copié ✓'; copyBtn.classList.add('copied');
+                setTimeout(function() { copyBtn.textContent = '📋 Copier le texte'; copyBtn.classList.remove('copied'); }, 1500);
+            });
+        }
+
+        function clearPost() { postInput.value = ""; isExpanded = false; postInput.focus(); updatePreview(); }
+
+        postInput.addEventListener('input', function() { isExpanded = false; updatePreview(); });
+        updatePreview();
+    </script>
+</body>
+</html>

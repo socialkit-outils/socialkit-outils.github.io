@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - SocialKit</title>
+    <style>
+        :root { --primary: #4f46e5; --primary-hover: #4338ca; --bg: #f8fafc; --card-bg: #ffffff; --text: #1e293b; --text-muted: #64748b; --border: #e2e8f0; }
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+        body { background-color: var(--bg); color: var(--text); line-height: 1.7; }
+        header { background: var(--card-bg); border-bottom: 1px solid var(--border); padding: 1rem 5%; display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-size: 1.5rem; font-weight: 800; color: var(--primary); text-decoration: none; }
+        .logo span { color: var(--text); }
+        .back-link { text-decoration: none; color: var(--text-muted); font-weight: 600; font-size: 0.95rem; }
+        .container { max-width: 700px; margin: 2.5rem auto; padding: 0 5%; }
+        .contact-card { background: var(--card-bg); border: 1px solid var(--border); border-radius: 14px; padding: 2.2rem; }
+        h1 { font-size: 1.9rem; margin-bottom: 0.6rem; }
+        p { color: var(--text-muted); margin-bottom: 1.2rem; }
+        .field { margin-bottom: 1rem; }
+        .field label { display: block; font-weight: 700; font-size: 0.9rem; margin-bottom: 0.4rem; }
+        .field input, .field textarea { width: 100%; padding: 0.75rem; border: 1px solid var(--border); border-radius: 8px; font-size: 1rem; outline: none; }
+        .btn-send { background: var(--primary); color: white; border: none; padding: 0.85rem 1.5rem; border-radius: 8px; font-weight: 700; font-size: 1rem; cursor: pointer; width: 100%; }
+        .btn-send:hover { background: var(--primary-hover); }
+        .direct-mail { margin-top: 1.5rem; padding-top: 1.2rem; border-top: 1px solid var(--border); font-size: 0.92rem; color: var(--text-muted); text-align: center; }
+        footer { background: #0f172a; color: #cbd5e1; padding: 2rem 5%; text-align: center; font-size: 0.9rem; margin-top: 3rem; }
+    </style>
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">Social<span>Kit</span></a>
+        <a href="index.html" class="back-link">← Retour à l'accueil</a>
+    </header>
+
+    <main class="container">
+        <div class="contact-card">
+            <h1>Contactez l'équipe SocialKit</h1>
+            <p>Une suggestion d'amélioration, un bug à signaler ou une question concernant nos outils ? Écrivez-nous directement.</p>
+
+            <form onsubmit="sendMail(event)">
+                <div class="field">
+                    <label for="senderName">Votre nom</label>
+                    <input type="text" id="senderName" required placeholder="Ex: Jean Dupont">
+                </div>
+                <div class="field">
+                    <label for="subject">Sujet de votre message</label>
+                    <input type="text" id="subject" required placeholder="Ex: Suggestion d'un nouvel outil">
+                </div>
+                <div class="field">
+                    <label for="message">Votre message</label>
+                    <textarea id="message" rows="5" required placeholder="Décrivez votre demande..."></textarea>
+                </div>
+                <button type="submit" class="btn-send">✉️ Envoyer le message</button>
+            </form>
+
+            <div class="direct-mail">
+                Ou écrivez-nous directement à l'adresse : <strong>rajajy.2610@gmail.com</strong>
+            </div>
+        </div>
+    </main>
+
+    <footer><p>© 2026 SocialKit - Tous droits réservés.</p></footer>
+
+    <script>
+        function sendMail(e) {
+            e.preventDefault();
+            const name = document.getElementById('senderName').value;
+            const subj = encodeURIComponent("[SocialKit] " + document.getElementById('subject').value);
+            const body = encodeURIComponent("De : " + name + "\n\n" + document.getElementById('message').value);
+            window.location.href = "mailto:rajajy.2610@://gmail.com" + subj + "&body=" + body;
+        }
+    </script>
+</body>
+</html>

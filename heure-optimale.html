@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-K3687G2H"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meilleure heure pour publier sur TikTok, Insta, Facebook... selon le pays où vous êtes (2026)</title>
+    <meta name="description" content="Trouvez l'heure optimale pour publier sur TikTok, Instagram, Facebook et LinkedIn selon le pays où vous êtes et convertissez automatiquement le décalage horaire.">
+    <style>
+        :root { --primary: #4f46e5; --primary-hover: #4338ca; --bg: #f8fafc; --card-bg: #ffffff; --text: #1e293b; --text-muted: #64748b; --border: #e2e8f0; --accent: #10b981; }
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+        body { background-color: var(--bg); color: var(--text); line-height: 1.6; }
+        header { background: var(--card-bg); border-bottom: 1px solid var(--border); padding: 1rem 5%; display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-size: 1.5rem; font-weight: 800; color: var(--primary); text-decoration: none; }
+        .logo span { color: var(--text); }
+        .back-link { text-decoration: none; color: var(--text-muted); font-weight: 600; font-size: 0.95rem; }
+        .container { max-width: 850px; margin: 2rem auto; padding: 0 5%; }
+        .tool-header { text-align: center; margin-bottom: 1.8rem; }
+        .tool-header h1 { font-size: 1.9rem; margin-bottom: 0.5rem; }
+        .tool-header p { color: var(--text-muted); }
+        .control-card { background: var(--card-bg); border: 1px solid var(--border); border-radius: 16px; padding: 1.8rem; box-shadow: 0 4px 20px rgba(0,0,0,0.04); margin-bottom: 1.5rem; }
+        .grid-selects { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; }
+        .field label { display: block; font-weight: 700; font-size: 0.88rem; margin-bottom: 0.4rem; }
+        .field select { width: 100%; padding: 0.75rem; border: 1px solid var(--border); border-radius: 10px; font-size: 0.98rem; outline: none; background: #fff; }
+        .field select:focus { border-color: var(--primary); }
+        .live-clock { text-align: center; background: #eef2ff; color: var(--primary); padding: 0.7rem; border-radius: 10px; font-weight: 700; font-size: 0.92rem; margin-top: 1.2rem; }
+        .slots-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; margin-bottom: 2rem; }
+        .slot-card { background: var(--card-bg); border: 1px solid var(--border); border-radius: 14px; padding: 1.4rem; text-align: center; transition: transform 0.2s, border-color 0.2s; }
+        .slot-card:hover { transform: translateY(-3px); border-color: var(--primary); }
+        .slot-moment { font-size: 0.8rem; text-transform: uppercase; font-weight: 700; color: var(--text-muted); letter-spacing: 0.5px; }
+        .local-time { font-size: 2rem; font-weight: 800; color: var(--primary); margin: 0.4rem 0; }
+        .target-time { font-size: 0.88rem; color: var(--text-muted); background: #f1f5f9; padding: 0.3rem 0.7rem; border-radius: 999px; display: inline-block; margin-bottom: 0.6rem; }
+        .slot-reason { font-size: 0.85rem; color: var(--text-muted); }
+        .ad-slot { display: none; margin: 2rem 0; padding: 1rem; background: #f1f5f9; border: 1px dashed #cbd5e1; text-align: center; color: #94a3b8; font-size: 0.85rem; border-radius: 8px; }
+        .article-box { background: var(--card-bg); border: 1px solid var(--border); border-radius: 12px; padding: 2rem; margin-bottom: 3rem; }
+        .article-box h2 { font-size: 1.35rem; margin: 1.3rem 0 0.7rem; }
+        .article-box h2:first-child { margin-top: 0; }
+        .article-box p, .article-box li { color: var(--text-muted); margin-bottom: 0.7rem; }
+        .article-box ul { padding-left: 1.5rem; }
+        footer { background: #0f172a; color: #cbd5e1; padding: 2rem 5%; text-align: center; font-size: 0.9rem; }
+    </style>
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">Social<span>Kit</span></a>
+        <a href="index.html" class="back-link">← Retour aux outils</a>
+    </header>
+
+    <main class="container">
+        <div class="tool-header">
+                <h1>🌍 Meilleure heure pour publier sur TikTok, Insta, Facebook... selon le pays où vous êtes</h1>
+            <p>Publiez au moment exact où votre audience cible est connectée, converti automatiquement dans votre heure locale.</p>
+        </div>
+
+        <div class="control-card">
+            <div class="grid-selects">
+                <div class="field">
+                    <label for="platformSelect">1. Réseau Social</label>
+                    <select id="platformSelect" onchange="calculateBestTimes()">
+                        <option value="tiktok">🎵 TikTok</option>
+                        <option value="instagram">📸 Instagram</option>
+                        <option value="linkedin">💼 LinkedIn</option>
+                        <option value="facebook">📘 Facebook</option>
+                        <option value="youtube">▶️ YouTube / Shorts</option>
+                    </select>
+                </div>
+                <div class="field">
+                    <label for="targetTz">2. Pays de votre audience cible</label>
+                    <select id="targetTz" onchange="calculateBestTimes()">
+                        <option value="Europe/Paris">🇫🇷 France / Belgique / Suisse</option>
+                        <option value="America/Toronto">🇨🇦 Canada (Québec / Est)</option>
+                        <option value="America/New_York">🇺🇸 États-Unis (Côte Est)</option>
+                        <option value="Indian/Antananarivo">🇲🇬 Madagascar / Océan Indien</option>
+                        <option value="Africa/Abidjan">🇨🇮 Afrique de l'Ouest (GMT)</option>
+                        <option value="Africa/Casablanca">🇲🇦 Maghreb (Maroc / Algérie)</option>
+                    </select>
+                </div>
+                <div class="field">
+                    <label for="myTz">3. Votre fuseau horaire (Où vous êtes)</label>
+                    <select id="myTz" onchange="calculateBestTimes()">
+                        <option value="auto">📍 Détection automatique (Votre appareil)</option>
+                        <option value="Indian/Antananarivo">🇲🇬 Madagascar (EAT / UTC+3)</option>
+                        <option value="Europe/Paris">🇫🇷 France / Europe Centrale</option>
+                        <option value="America/Toronto">🇨🇦 Canada (Montréal)</option>
+                        <option value="Africa/Abidjan">🇨🇮 Afrique de l'Ouest (UTC+0)</option>
+                    </select>
+                </div>
+            </div>
+            <div class="live-clock" id="clockInfo">Calcul des créneaux en cours...</div>
+        </div>
+
+        <div class="slots-grid" id="slotsContainer"></div>
+        <div class="ad-slot">Espace Publicitaire (Bannière AdSense)</div>
+
+        <article class="article-box">
+            <h2>Pourquoi l'heure de publication compte-t-elle sur les réseaux sociaux ?</h2>
+            <p>Les algorithmes de TikTok, Instagram et LinkedIn testent d'abord votre contenu auprès d'un petit échantillon d'utilisateurs durant les <strong>30 à 60 premières minutes</strong> suivant la publication. Si votre audience cible est endormie à ce moment-là, la portée initiale chute.</p>
+            <ul>
+                <li><strong>Le pic du matin (7h30 – 9h00) :</strong> Idéal sur LinkedIn et X pendant les trajets domicile-travail.</li>
+                <li><strong>La pause déjeuner (12h00 – 13h30) :</strong> Créneau très actif sur Instagram, Facebook et TikTok.</li>
+                <li><strong>La soirée (18h30 – 21h30) :</strong> Meilleur créneau global pour les vidéos divertissantes et éducatives sur TikTok et YouTube.</li>
+            </ul>
+        </article>
+    </main>
+
+    <footer><p>© 2026 SocialKit - Tous droits réservés.</p></footer>
+
+    <script>
+        const bestHoursByPlatform = {
+            tiktok: [
+                { moment: "Créneau Matin", hour: 8, min: 0, reason: "Consultation rapide au réveil et dans les transports." },
+                { moment: "Pause Déjeuner", hour: 12, min: 30, reason: "Pic d'activité élevé entre midi et 14h." },
+                { moment: "Pic Soirée (Prime)", hour: 19, min: 30, reason: "Meilleur taux de visionnage et de partages." }
+            ],
+            instagram: [
+                { moment: "Créneau Matin", hour: 8, min: 30, reason: "Idéal pour les Stories et carrousels éducatifs." },
+                { moment: "Pause Midi", hour: 12, min: 15, reason: "Forte interaction sur les Reels." },
+                { moment: "Fin de Journée", hour: 18, min: 30, reason: "Pic d'engagement en sortie de travail." }
+            ],
+            linkedin: [
+                { moment: "Avant le bureau", hour: 8, min: 0, reason: "Créneau n° 1 des décideurs et professionnels." },
+                { moment: "Pause Déjeuner", hour: 12, min: 0, reason: "Deuxième pic de lecture de la journée." },
+                { moment: "Fin d'après-midi", hour: 17, min: 30, reason: "Bon engagement sur les retours d'expérience." }
+            ],
+            facebook: [
+                { moment: "Matinée", hour: 9, min: 0, reason: "Consultation régulière du fil d'actualité." },
+                { moment: "Déjeuner", hour: 13, min: 0, reason: "Pic de commentaires et de partages." },
+                { moment: "Soirée Détente", hour: 20, min: 0, reason: "Audience connectée sur mobile et tablette." }
+            ],
+            youtube: [
+                { moment: "Fin de matinée", hour: 11, min: 0, reason: "Laisse le temps à la vidéo d'être indexée avant midi." },
+                { moment: "Sortie des cours", hour: 16, min: 30, reason: "Très fort trafic sur YouTube et Shorts." },
+                { moment: "Prime Time Soir", hour: 19, min: 0, reason: "Meilleur créneau pour les vidéos longues et Shorts." }
+            ]
+        };
+
+        function getOffsetMinutes(timeZone) {
+            const now = new Date();
+            const utcDate = new Date(now.toLocaleString('en-US', { timeZone: 'UTC' }));
+            const tzDate = new Date(now.toLocaleString('en-US', { timeZone: timeZone }));
+            return (tzDate - utcDate) / 60000;
+        }
+
+        function formatTime(totalMinutes) {
+            let mins = ((totalMinutes % 1440) + 1440) % 1440;
+            const h = Math.floor(mins / 60);
+            const m = mins % 60;
+            return String(h).padStart(2, '0') + 'h' + String(m).padStart(2, '0');
+        }
+
+        function calculateBestTimes() {
+            const platform = document.getElementById('platformSelect').value;
+            const targetTz = document.getElementById('targetTz').value;
+            let myTz = document.getElementById('myTz').value;
+
+            if (myTz === 'auto') {
+                myTz = Intl.DateTimeFormat().resolvedOptions().timeZone || 'Indian/Antananarivo';
+            }
+
+            const targetOffset = getOffsetMinutes(targetTz);
+            const myOffset = getOffsetMinutes(myTz);
+            const diffMinutes = myOffset - targetOffset;
+            const diffHours = diffMinutes / 60;
+
+            const sign = diffHours >= 0 ? '+' : '';
+            document.getElementById('clockInfo').textContent = 
+                "Décalage horaire : " + sign + diffHours + "h entre l'audience cible et votre fuseau (" + myTz + ")";
+
+            const slots = bestHoursByPlatform[platform];
+            const container = document.getElementById('slotsContainer');
+            container.innerHTML = "";
+
+            slots.forEach(function(slot) {
+                const targetTotalMins = slot.hour * 60 + slot.min;
+                const localTotalMins = targetTotalMins + diffMinutes;
+
+                let dayNote = "";
+                if (targetTotalMins + diffMinutes >= 1440) dayNote = " (le lendemain)";
+                if (targetTotalMins + diffMinutes < 0) dayNote = " (la veille)";
+
+                const card = document.createElement('div');
+                card.className = 'slot-card';
+                card.innerHTML = 
+                    '<div class="slot-moment">' + slot.moment + '</div>' +
+                    '<div class="local-time">' + formatTime(localTotalMins) + '<span style="font-size:0.9rem; font-weight:600;">' + dayNote + '</span></div>' +
+                    '<div class="target-time">Heure locale cible : ' + formatTime(targetTotalMins) + '</div>' +
+                    '<div class="slot-reason">' + slot.reason + '</div>';
+                container.appendChild(card);
+            });
+        }
+
+        calculateBestTimes();
+    </script>
+</body>
+</html>
