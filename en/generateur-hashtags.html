@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script src="https://quge5.com/88/tag.min.js" data-zone="320300" async data-cfasync="false"></script>
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-K3687G2H"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TikTok, Instagram, Reels & LinkedIn Hashtag Generator (Free Tool)</title>
+    <meta name="description" content="Find the best targeted hashtags for free to boost the reach of your TikTok videos, Instagram Reels, YouTube Shorts, and LinkedIn posts without signup.">
+    <link rel="alternate" hreflang="fr" href="https://socialkit-outils.github.io/generateur-hashtags.html" />
+    <link rel="alternate" hreflang="en" href="https://socialkit-outils.github.io/en/generateur-hashtags.html" />
+    <link rel="alternate" hreflang="x-default" href="https://socialkit-outils.github.io/generateur-hashtags.html" />
+    <style>
+        :root {
+            --primary: #4f46e5;
+            --primary-hover: #4338ca;
+            --bg: #f8fafc;
+            --card-bg: #ffffff;
+            --text: #0f172a;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+        body { background-color: var(--bg); color: var(--text); line-height: 1.6; }
+        header { background: var(--card-bg); border-bottom: 1px solid var(--border); padding: 1rem 5%; display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-size: 1.5rem; font-weight: 800; color: var(--primary); text-decoration: none; }
+        .logo span { color: var(--text); }
+        .header-right { display: flex; align-items: center; gap: 1.2rem; }
+        .back-link { color: var(--text-muted); text-decoration: none; font-weight: 500; font-size: 0.95rem; }
+        .back-link:hover { color: var(--primary); }
+        .lang-switch { font-size: 0.85rem; font-weight: 700; color: var(--text-muted); border: 1px solid var(--border); padding: 0.3rem 0.6rem; border-radius: 6px; }
+        .lang-switch a { text-decoration: none; color: var(--text-muted); }
+        .lang-switch span.active { color: var(--primary); }
+        .container { max-width: 850px; margin: 2.5rem auto; padding: 0 5%; }
+        .tool-header { text-align: center; margin-bottom: 2rem; }
+        .tool-header h1 { font-size: 2rem; font-weight: 800; margin-bottom: 0.6rem; color: var(--text); }
+        .tool-header p { color: var(--text-muted); font-size: 1.05rem; }
+        .card { background: var(--card-bg); border: 1px solid var(--border); border-radius: 16px; padding: 2rem; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.04); margin-bottom: 2rem; }
+        .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 1.25rem; }
+        @media (max-width: 600px) { .form-grid { grid-template-columns: 1fr; } }
+        label { display: block; font-weight: 600; font-size: 0.92rem; margin-bottom: 0.45rem; color: var(--text); }
+        select, input { width: 100%; padding: 0.8rem 1rem; border: 1px solid var(--border); border-radius: 10px; font-size: 1rem; background: #fff; color: var(--text); }
+        select:focus, input:focus { outline: none; border-color: var(--primary); }
+        .btn-generate { width: 100%; padding: 0.95rem; background: var(--primary); color: #fff; border: none; border-radius: 10px; font-size: 1rem; font-weight: 700; cursor: pointer; margin-top: 0.5rem; transition: background 0.2s; }
+        .btn-generate:hover { background: var(--primary-hover); }
+        .result-area { margin-top: 1.75rem; background: #f1f5f9; border: 1px solid #cbd5e1; border-radius: 12px; padding: 1.5rem; }
+        .result-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.8rem; flex-wrap: wrap; gap: 0.5rem; }
+        .badge-count { background: #e0e7ff; color: var(--primary); font-weight: 700; font-size: 0.82rem; padding: 4px 10px; border-radius: 20px; }
+        .hashtags-box { background: #fff; border: 1px solid var(--border); border-radius: 10px; padding: 1rem; font-size: 1rem; color: #1e293b; line-height: 1.8; min-height: 90px; word-spacing: 4px; }
+        .tags-pills { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1rem; }
+        .pill { background: #fff; border: 1px solid #cbd5e1; padding: 5px 12px; border-radius: 20px; font-size: 0.85rem; color: #334155; cursor: pointer; transition: all 0.15s; }
+        .pill:hover { border-color: var(--primary); color: var(--primary); background: #eef2ff; }
+        .btn-copy { width: 100%; margin-top: 1.2rem; padding: 0.85rem; background: #0f172a; color: #fff; border: none; border-radius: 10px; font-weight: 700; font-size: 0.95rem; cursor: pointer; }
+        .btn-copy:hover { opacity: 0.9; }
+        .ad-slot { display: none; margin: 2rem 0; padding: 1rem; background: #f1f5f9; border: 1px dashed #cbd5e1; text-align: center; color: #94a3b8; border-radius: 8px; }
+        .article-box { background: var(--card-bg); border: 1px solid var(--border); border-radius: 12px; padding: 2rem; }
+        .article-box h2 { font-size: 1.35rem; margin-bottom: 1rem; }
+        .article-box h3 { font-size: 1.05rem; margin: 1.2rem 0 0.4rem; }
+        .article-box p { color: var(--text-muted); margin-bottom: 0.8rem; font-size: 0.95rem; }
+        footer { text-align: center; padding: 2rem 5%; color: var(--text-muted); font-size: 0.9rem; border-top: 1px solid var(--border); margin-top: 3rem; }
+        footer a { color: var(--text-muted); text-decoration: none; margin: 0 10px; }
+    </style>
+</head>
+<body>
+
+<header>
+    <a href="index.html" class="logo">Social<span>Kit</span></a>
+    <div class="header-right">
+        <a href="index.html" class="back-link">← All Tools</a>
+        <div class="lang-switch"><a href="../generateur-hashtags.html">FR</a> | <span class="active">EN</span></div>
+    </div>
+</header>
+
+<div class="container">
+    <div class="tool-header">
+        <h1>#️⃣ TikTok, Instagram, Facebook & X Hashtag Generator (2026)</h1>
+        <p>Get a balanced mix of trending and niche hashtags to boost the organic reach of your posts.</p>
+    </div>
+
+    <div class="card">
+        <div class="form-grid">
+            <div>
+                <label for="platform">Social Network</label>
+                <select id="platform" onchange="generateHashtags()">
+                    <option value="tiktok" selected>TikTok (5 to 8 hashtags recommended)</option>
+                    <option value="instagram">Instagram / Reels (10 to 15 hashtags)</option>
+                    <option value="facebook">Facebook / Reels (3 to 5 hashtags)</option>
+                    <option value="twitter">X / Twitter (2 to 3 hashtags)</option>
+                    <option value="linkedin">LinkedIn (3 to 5 professional hashtags)</option>
+                    <option value="youtube">YouTube Shorts (4 to 6 hashtags)</option>
+                </select>
+            </div>
+            <div>
+                <label for="niche">Content Niche</label>
+                <select id="niche" onchange="generateHashtags()">
+                    <option value="business">Business / Money / Entrepreneurship</option>
+                    <option value="createur" selected>Content Creation / Social Media Tips</option>
+                    <option value="lifestyle">Lifestyle / Vlog / Comedy</option>
+                    <option value="sport">Fitness / Workout / Nutrition</option>
+                    <option value="beaute">Beauty / Fashion / Skincare</option>
+                    <option value="tech">Tech / AI / Apps</option>
+                    <option value="ecommerce">E-commerce / Online Selling</option>
+                </select>
+            </div>
+        </div>
+
+        <div>
+            <label for="keyword">Your main keyword (optional)</label>
+            <input type="text" id="keyword" placeholder="e.g., video editing, easy recipe, travel, freelance..." oninput="generateHashtags()">
+        </div>
+
+        <button class="btn-generate" onclick="generateHashtags()">🔄 Generate New Combination</button>
+
+        <div class="result-area">
+            <div class="result-header">
+                <strong>Ready-to-post hashtags:</strong>
+                <span class="badge-count" id="tagCount">0 hashtags</span>
+            </div>
+            <div class="hashtags-box" id="hashtagsOutput"></div>
+            <div class="tags-pills" id="individualPills"></div>
+            <button class="btn-copy" id="copyBtn" onclick="copyHashtags()">📋 Copy All Hashtags</button>
+        </div>
+    </div>
+
+    <div class="ad-slot" style="display: none;">Ad Space (AdSense Banner)</div>
+
+    <div class="article-box">
+        <h2>How to Choose the Right Hashtags in 2026?</h2>
+        <p>In 2026, algorithms on TikTok, Instagram, Facebook, and X use hashtags as social SEO keywords to understand the exact topic of your video or post.</p>
+        
+        <h3>The Golden 30 / 40 / 30 Mix Rule</h3>
+        <p>Avoid relying solely on massive tags like <em>#fyp</em> or <em>#viral</em> where your post gets buried within seconds. Instead, combine broad discovery tags, medium-sized niche tags, and ultra-specific keywords matching your topic.</p>
+
+        <h3>How Many Hashtags Should You Use per Platform?</h3>
+        <p>On <strong>TikTok</strong> and <strong>YouTube Shorts</strong>, stick to 4 to 7 highly relevant hashtags. On <strong>Instagram</strong>, 8 to 15 targeted hashtags still perform well. On <strong>Facebook</strong>, <strong>LinkedIn</strong>, and <strong>X (Twitter)</strong>, keep it clean with 2 to 5 focused hashtags at the end of your caption to avoid looking spammy.</p>
+    </div>
+</div>
+<section style="max-width: 800px; margin: 40px auto; padding: 20px; line-height: 1.6; color: #333;">
+  <h2>How to Pick the Best Hashtags on TikTok, Instagram, and LinkedIn in 2026?</h2>
+  <p><strong>Hashtags</strong> primarily tell social media algorithms what your video or post is about so it gets served to the right viewers. Using relevant keywords also boosts your discoverability inside TikTok and Instagram search bars.</p>
+  <h3>The 3-Tier Hashtag Strategy to Maximize Views:</h3>
+  <ul>
+    <li><strong>2 Broad Hashtags (High Volume):</strong> To categorize your overall industry (e.g., <em>#digitalmarketing, #contentcreator</em>).</li>
+    <li><strong>2 to 3 Niche Hashtags (Medium Competition):</strong> To reach a targeted, high-intent audience (e.g., <em>#tiktoktips, #socialmediamanager</em>).</li>
+    <li><strong>1 Topic-Specific Hashtag:</strong> Describing the exact subject of today's post.</li>
+  </ul>
+</section>
+<footer>
+    <a href="index.html">Home</a>
+    <a href="mentions-legales.html">Legal Notice</a>
+    <a href="confidentialite.html">Privacy Policy</a>
+    <a href="contact.html">Contact</a>
+    <p style="margin-top: 10px;">© 2026 SocialKit - All rights reserved.</p>
+</footer>
+<script>
+    const hashtagBank = {
+        business: [
+            "#entrepreneurship", "#onlinebusiness", "#financialfreedom", "#passiveincome",
+            "#makemoneyonline", "#freelancelife", "#businessmindset", "#startups",
+            "#successtips", "#entrepreneurmindset", "#sidehustle", "#workfromanywhere", "#wealthbuilding"
+        ],
+        createur: [
+            "#contentcreator", "#tiktoktips", "#tiktokgrowth", "#instagramtips",
+            "#growontiktok", "#tiktokalgorithm", "#videoediting", "#freetools",
+            "#contentcreation", "#contentstrategy", "#socialmediamanager", "#instagramreels", "#videotips"
+        ],
+        lifestyle: [
+            "#dailyvlog", "#dayinmylife", "#relatable", "#everydaylife", "#goodvibes",
+            "#storytime", "#lifestyleblogger", "#trending2026", "#vlogger", "#shareyourstory", "#morningroutine"
+        ],
+        sport: [
+            "#fitnessmotivation", "#workoutroutine", "#weightlossjourney", "#strengthtraining", "#gymlife",
+            "#healthynutrition", "#fitnesstips", "#homeworkout", "#cardio", "#healthylifestyle", "#fitnessgoals"
+        ],
+        beaute: [
+            "#beautytips", "#skincareroutine", "#glowingskin", "#makeuptutorial", "#fashionstyle",
+            "#ootd", "#selfcare", "#beautyhacks", "#skincareproducts", "#trendingfashion"
+        ],
+        tech: [
+            "#artificialintelligence", "#aitools", "#techtips", "#usefulapps",
+            "#technology", "#productivityhacks", "#timesaver", "#usefulwebsites", "#techinnovation", "#digital2026"
+        ],
+        ecommerce: [
+            "#ecommercebusiness", "#onlineselling", "#dropshipping", "#onlinestore",
+            "#digitalmarketing", "#shopifytips", "#tiktokshop", "#brandbuilding", "#smallbusinessowner", "#marketingstrategy"
+        ]
+    };
+
+    const platformTags = {
+        tiktok: ["#fyp", "#foryou", "#tiktoktips", "#viral2026", "#discover"],
+        instagram: ["#instagood", "#reelsinstagram", "#instatips", "#explorepage", "#reelsvideo"],
+        facebook: ["#facebookreels", "#socialmedia", "#community", "#trending", "#tips"],
+        twitter: ["#x", "#thread", "#technews", "#trendingnow", "#insights"],
+        linkedin: ["#linkedin", "#careertips", "#marketing", "#networking", "#digitalstrategy"],
+        youtube: ["#shorts", "#youtubeshorts", "#youtuber", "#protips", "#tutorial"]
+    };
+
+    const platformLimits = {
+        tiktok: 7,
+        instagram: 12,
+        facebook: 4,
+        twitter: 3,
+        linkedin: 4,
+        youtube: 5
+    };
+
+    function cleanKeyword(str) {
+        return str.toLowerCase()
+            .normalize("NFD").replace(/[\u0300-\u036f]/g, "")
+            .replace(/[^a-z0-9\s]/g, "")
+            .trim();
+    }
+
+    function generateHashtags() {
+        const platform = document.getElementById('platform').value;
+        const niche = document.getElementById('niche').value;
+        const rawKw = document.getElementById('keyword').value;
+        const limit = platformLimits[platform];
+
+        let selected = [];
+
+        if (rawKw.trim().length > 0) {
+            const cleaned = cleanKeyword(rawKw);
+            const joined = cleaned.replace(/\s+/g, '');
+            if (joined.length > 1) {
+                selected.push('#' + joined);
+                if (limit > 3) {
+                    selected.push('#' + joined + '2026');
+                }
+                const words = cleaned.split(/\s+/);
+                if (words.length > 1) {
+                    words.forEach(w => {
+                        if (w.length > 2 && selected.length < limit - 1) selected.push('#' + w);
+                    });
+                }
+            }
+        }
+
+        const nichePool = [...hashtagBank[niche]].sort(() => 0.5 - Math.random());
+        const platPool = [...platformTags[platform]].sort(() => 0.5 - Math.random());
+
+        for (let tag of nichePool) {
+            if (selected.length < limit - 1 && !selected.includes(tag)) {
+                selected.push(tag);
+            }
+        }
+
+        for (let tag of platPool) {
+            if (selected.length < limit && !selected.includes(tag)) {
+                selected.push(tag);
+            }
+        }
+
+        document.getElementById('hashtagsOutput').textContent = selected.join(' ');
+        document.getElementById('tagCount').textContent = selected.length + ' hashtags';
+
+        const pillsContainer = document.getElementById('individualPills');
+        pillsContainer.innerHTML = '';
+        selected.forEach(tag => {
+            const span = document.createElement('span');
+            span.className = 'pill';
+            span.textContent = tag;
+            span.title = 'Click to copy only this hashtag';
+            span.onclick = () => {
+                navigator.clipboard.writeText(tag);
+                span.textContent = '✓ ' + tag;
+                setTimeout(() => span.textContent = tag, 1200);
+            };
+            pillsContainer.appendChild(span);
+        });
+    }
+
+    function copyHashtags() {
+        const text = document.getElementById('hashtagsOutput').textContent;
+        navigator.clipboard.writeText(text).then(() => {
+            const btn = document.getElementById('copyBtn');
+            const old = btn.textContent;
+            btn.textContent = '✅ Hashtags copied!';
+            setTimeout(() => btn.textContent = old, 2000);
+        });
+    }
+
+    window.onload = generateHashtags;
+</script>
+
+</body>
+</html>

@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script src="https://quge5.com/88/tag.min.js" data-zone="320300" async data-cfasync="false"></script>
+    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-K3687G2H"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Viral Hook Generator for TikTok, Reels & LinkedIn (Free Tool)</title>
+    <meta name="description" content="Generate high-converting 3-second hooks for free to capture attention immediately on TikTok, Instagram Reels, YouTube Shorts, and LinkedIn.">
+    <link rel="alternate" hreflang="fr" href="https://socialkit-outils.github.io/generateur-hooks.html" />
+    <link rel="alternate" hreflang="en" href="https://socialkit-outils.github.io/en/generateur-hooks.html" />
+    <link rel="alternate" hreflang="x-default" href="https://socialkit-outils.github.io/generateur-hooks.html" />
+    <style>
+        :root { --primary: #4f46e5; --primary-hover: #4338ca; --bg: #f8fafc; --card-bg: #ffffff; --text: #1e293b; --text-muted: #64748b; --border: #e2e8f0; --success: #10b981; }
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+        body { background-color: var(--bg); color: var(--text); line-height: 1.6; }
+        header { background: var(--card-bg); border-bottom: 1px solid var(--border); padding: 1rem 5%; display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-size: 1.5rem; font-weight: 800; color: var(--primary); text-decoration: none; }
+        .logo span { color: var(--text); }
+        .header-right { display: flex; align-items: center; gap: 1.2rem; }
+        .back-link { text-decoration: none; color: var(--text-muted); font-weight: 600; font-size: 0.95rem; }
+        .lang-switch { font-size: 0.85rem; font-weight: 700; color: var(--text-muted); border: 1px solid var(--border); padding: 0.3rem 0.6rem; border-radius: 6px; }
+        .lang-switch a { text-decoration: none; color: var(--text-muted); }
+        .lang-switch span.active { color: var(--primary); }
+        .container { max-width: 850px; margin: 2rem auto; padding: 0 5%; }
+        .tool-header { text-align: center; margin-bottom: 1.8rem; }
+        .tool-header h1 { font-size: 1.9rem; margin-bottom: 0.5rem; }
+        .tool-header p { color: var(--text-muted); }
+        .control-card { background: var(--card-bg); border: 1px solid var(--border); border-radius: 16px; padding: 1.8rem; box-shadow: 0 4px 20px rgba(0,0,0,0.04); margin-bottom: 1.5rem; }
+        .grid-inputs { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 1.2rem; }
+        @media (max-width: 650px) { .grid-inputs { grid-template-columns: 1fr; } }
+        .field label { display: block; font-weight: 700; font-size: 0.9rem; margin-bottom: 0.4rem; }
+        .field select, .field input { width: 100%; padding: 0.75rem; border: 1px solid var(--border); border-radius: 10px; font-size: 1rem; outline: none; }
+        .field select:focus, .field input:focus { border-color: var(--primary); }
+        .btn-generate { width: 100%; background: var(--primary); color: white; border: none; padding: 0.9rem; border-radius: 10px; font-size: 1.05rem; font-weight: 700; cursor: pointer; transition: background 0.2s; }
+        .btn-generate:hover { background: var(--primary-hover); }
+        .hooks-list { display: flex; flex-direction: column; gap: 0.9rem; margin-bottom: 2rem; }
+        .hook-item { background: var(--card-bg); border: 1px solid var(--border); border-radius: 12px; padding: 1.1rem 1.3rem; display: flex; justify-content: space-between; align-items: center; gap: 1rem; transition: border-color 0.2s; }
+        .hook-item:hover { border-color: var(--primary); }
+        .hook-tag { font-size: 0.72rem; text-transform: uppercase; font-weight: 700; color: var(--primary); letter-spacing: 0.5px; margin-bottom: 0.25rem; }
+        .hook-text { font-size: 1.08rem; font-weight: 600; color: var(--text); }
+        .copy-btn { background: #f1f5f9; color: var(--text); border: 1px solid var(--border); padding: 0.6rem 1rem; border-radius: 8px; font-weight: 600; font-size: 0.88rem; cursor: pointer; white-space: nowrap; transition: all 0.2s; }
+        .copy-btn:hover { background: var(--primary); color: white; border-color: var(--primary); }
+        .copy-btn.copied { background: var(--success); color: white; border-color: var(--success); }
+        .ad-slot { display: none; margin: 2rem 0; padding: 1rem; background: #f1f5f9; border: 1px dashed #cbd5e1; text-align: center; color: #94a3b8; font-size: 0.85rem; border-radius: 8px; }
+        .article-box { background: var(--card-bg); border: 1px solid var(--border); border-radius: 12px; padding: 2rem; margin-bottom: 3rem; }
+        .article-box h2 { font-size: 1.35rem; margin: 1.3rem 0 0.7rem; }
+        .article-box h2:first-child { margin-top: 0; }
+        .article-box p, .article-box li { color: var(--text-muted); margin-bottom: 0.7rem; }
+        .article-box ul { padding-left: 1.5rem; }
+        footer { background: #0f172a; color: #cbd5e1; padding: 2rem 5%; text-align: center; font-size: 0.9rem; }
+        footer a { color: #94a3b8; text-decoration: none; margin: 0 10px; }
+        footer a:hover { color: #ffffff; }
+    </style>
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">Social<span>Kit</span></a>
+        <div class="header-right">
+            <a href="index.html" class="back-link">← All Tools</a>
+            <div class="lang-switch"><a href="../generateur-hooks.html">FR</a> | <span class="active">EN</span></div>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="tool-header">
+            <h1>🎣 3-Second Viral Hook Examples for TikTok & Reels</h1>
+            <p>Grab attention within the first 3 seconds of your TikToks, Reels, Shorts, or LinkedIn posts.</p>
+        </div>
+
+        <div class="control-card">
+            <div class="grid-inputs">
+                <div class="field">
+                    <label for="nicheSelect">Choose your niche</label>
+                    <select id="nicheSelect" onchange="generateHooks()">
+                        <option value="all">All Niches (Versatile)</option>
+                        <option value="business">Business / Money / Freelancing</option>
+                        <option value="tech">Tech / Artificial Intelligence / Tools</option>
+                        <option value="lifestyle">Productivity / Self-Improvement</option>
+                        <option value="fitness">Fitness / Health / Nutrition</option>
+                    </select>
+                </div>
+                <div class="field">
+                    <label for="topicInput">Your keyword or topic (optional)</label>
+                    <input type="text" id="topicInput" placeholder="e.g., video editing, weight loss..." oninput="generateHooks()">
+                </div>
+            </div>
+            <button class="btn-generate" onclick="generateHooks()">🔄 Generate New Hooks</button>
+        </div>
+
+        <div class="hooks-list" id="hooksContainer"></div>
+        <div class="ad-slot">Ad Space (AdSense Banner)</div>
+
+        <article class="article-box">
+            <h2>What Is a "Hook" and Why Does It Drive Virality?</h2>
+            <p>On TikTok, Instagram Reels, and YouTube Shorts, viewers decide in <strong>under 3 seconds</strong> whether to keep watching or swipe away. The <em>Hook</em> is the very first line spoken or displayed on screen.</p>
+            <ul>
+                <li><strong>Curiosity Gap:</strong> Promising an insider secret few people know compels viewers to watch until the end.</li>
+                <li><strong>Mistake Alert:</strong> Calling out a common mistake makes viewers immediately check if they are doing it wrong.</li>
+                <li><strong>Data-Backed Proof:</strong> Opening with a concrete result or time-saving metric builds instant credibility.</li>
+            </ul>
+        </article>
+    </main>
+<section style="max-width: 800px; margin: 40px auto; padding: 20px; line-height: 1.6; color: #333;">
+  <h2>Why Do the First 3 Seconds (The Hook) Decide Your Video's Success?</h2>
+  <p>On <strong>TikTok, Instagram Reels, and YouTube Shorts</strong>, a viewer decides in less than <strong>2 seconds</strong> whether to keep watching or scroll past. A strong <em>hook</em> boosts your retention rate and sends a powerful positive signal to the algorithm.</p>
+  <h3>The 4 Highest-Converting Hook Formulas:</h3>
+  <ul>
+    <li><strong>Contrarian Hook:</strong> Challenge a popular belief in your industry to spark instant surprise.</li>
+    <li><strong>Quantified Promise:</strong> State a specific outcome or measurable time-saver right in the opening line.</li>
+    <li><strong>Mistake Warning:</strong> Alert your audience to a hidden trap they might be falling into.</li>
+    <li><strong>Direct Question:</strong> Speak directly to a problem your viewer is actively trying to solve.</li>
+  </ul>
+</section>
+
+        <footer>
+        <a href="index.html">Home</a>
+        <a href="mentions-legales.html">Legal Notice</a>
+        <a href="confidentialite.html">Privacy Policy</a>
+        <a href="contact.html">Contact</a>
+        <p style="margin-top: 10px;">© 2026 SocialKit - All rights reserved.</p>
+    </footer>
+
+    <script>
+        const hooksDatabase = [
+            { niche: "all", type: "Mistake to Avoid", text: "Stop making this mistake if you want to succeed in [TOPIC]." },
+            { niche: "all", type: "Hidden Secret", text: "Nobody talks about this [TOPIC] trick, yet it changes everything." },
+            { niche: "all", type: "Time Saver", text: "Here is how I saved 10 hours a week using [TOPIC]." },
+            { niche: "all", type: "Contrarian", text: "Everything you've been told about [TOPIC] is wrong. Here's the truth:" },
+            { niche: "all", type: "Quick List", text: "3 things I wish I knew before starting [TOPIC]." },
+            { niche: "all", type: "Curiosity", text: "I tested [TOPIC] for 30 days and here is what actually happened." },
+            { niche: "business", type: "Opportunity", text: "How to start [TOPIC] from zero dollars today." },
+            { niche: "business", type: "Profitability", text: "Why 99% of beginners fail at [TOPIC] (and how to be in the top 1%)." },
+            { niche: "business", type: "Social Proof", text: "The exact system I use to attract clients with [TOPIC]." },
+            { niche: "business", type: "Warning", text: "Never launch a [TOPIC] project before checking these 2 things." },
+            { niche: "tech", type: "Free Tool", text: "This free [TOPIC] tool is so powerful it feels like a cheat code." },
+            { niche: "tech", type: "Future / AI", text: "If you're not using [TOPIC] in 2026, you're falling way behind." },
+            { niche: "tech", type: "60-Sec Tutorial", text: "In under 30 seconds, I'll show you the best secret about [TOPIC]." },
+            { niche: "lifestyle", type: "Daily Habit", text: "The 5-minute rule that completely changed how I handle [TOPIC]." },
+            { niche: "lifestyle", type: "Breakthrough", text: "The day I realized this about [TOPIC], my life got 10x easier." },
+            { niche: "lifestyle", type: "Psychology", text: "3 silent signs that you have finally mastered [TOPIC]." },
+            { niche: "fitness", type: "Myth Busted", text: "You don't need to suffer for hours to see progress in [TOPIC]." },
+            { niche: "fitness", type: "Fast Results", text: "Make this tiny tweak to your [TOPIC] tomorrow morning and watch what happens." },
+            { niche: "fitness", type: "Common Mistake", text: "The #1 reason you're plateauing despite your efforts in [TOPIC]." }
+        ];
+
+        function generateHooks() {
+            const selectedNiche = document.getElementById('nicheSelect').value;
+            const rawTopic = document.getElementById('topicInput').value.trim();
+            const topic = rawTopic !== "" ? rawTopic : "your niche";
+            const container = document.getElementById('hooksContainer');
+
+            let filtered = hooksDatabase.filter(h => selectedNiche === "all" || h.niche === selectedNiche || h.niche === "all");
+            
+            filtered = filtered.sort(() => Math.random() - 0.5).slice(0, 8);
+
+            container.innerHTML = "";
+            filtered.forEach(function(item) {
+                const finalHook = item.text.replace(/\[TOPIC\]/g, topic);
+                
+                const card = document.createElement('div');
+                card.className = 'hook-item';
+
+                const left = document.createElement('div');
+                left.innerHTML = '<div class="hook-tag">' + item.type + '</div><div class="hook-text">"' + finalHook + '"</div>';
+
+                const btn = document.createElement('button');
+                btn.className = 'copy-btn';
+                btn.textContent = 'Copy';
+                btn.onclick = function() {
+                    navigator.clipboard.writeText(finalHook).then(function() {
+                        btn.textContent = 'Copied ✓';
+                        btn.classList.add('copied');
+                        setTimeout(function() {
+                            btn.textContent = 'Copy';
+                            btn.classList.remove('copied');
+                        }, 1500);
+                    });
+                };
+
+                card.appendChild(left);
+                card.appendChild(btn);
+                container.appendChild(card);
+            });
+        }
+
+        generateHooks();
+    </script>
+</body>
+</html>
