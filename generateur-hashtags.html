@@ -12,7 +12,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Générateur de Hashtags TikTok, Instagram, Reels & LinkedIn (Outil Gratuit)</title>
 <meta name="description" content="Trouvez gratuitement les meilleurs hashtags ciblés pour booster la visibilité de vos vidéos TikTok, Reels Instagram, YouTube Shorts et posts LinkedIn sans inscription.">
-    <style>
+       <link rel="alternate" hreflang="fr" href="https://socialkit-outils.github.io/generateur-hashtags.html" />
+    <link rel="alternate" hreflang="en" href="https://socialkit-outils.github.io/en/generateur-hashtags.html" />
+    <link rel="alternate" hreflang="x-default" href="https://socialkit-outils.github.io/generateur-hashtags.html" />
+ <style>
         :root {
             --primary: #4f46e5;
             --primary-hover: #4338ca;
@@ -29,6 +32,10 @@
         .logo span { color: var(--text); }
         .back-link { color: var(--text-muted); text-decoration: none; font-weight: 500; font-size: 0.95rem; }
         .back-link:hover { color: var(--primary); }
+        .header-right { display: flex; align-items: center; gap: 1.2rem; }
+        .lang-switch { font-size: 0.85rem; font-weight: 700; color: var(--text-muted); border: 1px solid var(--border); padding: 0.3rem 0.6rem; border-radius: 6px; }
+        .lang-switch a { text-decoration: none; color: var(--text-muted); }
+        .lang-switch span.active { color: var(--primary); }
         .container { max-width: 850px; margin: 2.5rem auto; padding: 0 5%; }
         .tool-header { text-align: center; margin-bottom: 2rem; }
         .tool-header h1 { font-size: 2rem; font-weight: 800; margin-bottom: 0.6rem; color: var(--text); }
@@ -63,7 +70,10 @@
 
 <header>
     <a href="index.html" class="logo">Social<span>Kit</span></a>
-    <a href="index.html" class="back-link">← Retour aux outils</a>
+        <div class="header-right">
+        <a href="index.html" class="back-link">← Retour aux outils</a>
+        <div class="lang-switch"><span class="active">FR</span> | <a href="en/generateur-hashtags.html">EN</a></div>
+    </div>
 </header>
 
 <div class="container">

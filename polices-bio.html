@@ -12,7 +12,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Générateur de Polices & Écriture Esthétique pour Bio Insta et TikTok (Copier-Coller)</title>
 <meta name="description" content="Transformez votre pseudo et votre biographie Instagram, TikTok, Discord ou Facebook avec plus de 36 polices d'écriture esthétiques et symboles rares à copier-coller gratuitement sans inscription.">
-    <style>
+        <link rel="alternate" hreflang="fr" href="https://socialkit-outils.github.io/polices-bio.html" />
+    <link rel="alternate" hreflang="en" href="https://socialkit-outils.github.io/en/polices-bio.html" />
+    <link rel="alternate" hreflang="x-default" href="https://socialkit-outils.github.io/polices-bio.html" />
+<style>
         :root {
             --primary: #4f46e5;
             --primary-hover: #4338ca;
@@ -31,6 +34,10 @@
         .logo span { color: var(--text); }
         .back-link { text-decoration: none; color: var(--text-muted); font-weight: 600; font-size: 0.95rem; }
         .back-link:hover { color: var(--primary); }
+        .header-right { display: flex; align-items: center; gap: 1.2rem; }
+        .lang-switch { font-size: 0.85rem; font-weight: 700; color: var(--text-muted); border: 1px solid var(--border); padding: 0.3rem 0.6rem; border-radius: 6px; }
+        .lang-switch a { text-decoration: none; color: var(--text-muted); }
+        .lang-switch span.active { color: var(--primary); }
 
         .container { max-width: 850px; margin: 2rem auto; padding: 0 5%; }
         .tool-header { text-align: center; margin-bottom: 2rem; }
@@ -71,13 +78,18 @@
         .article-box ul { padding-left: 1.5rem; }
 
         footer { background: #0f172a; color: #cbd5e1; padding: 2rem 5%; text-align: center; font-size: 0.9rem; }
+        footer a { color: #94a3b8; text-decoration: none; margin: 0 10px; }
+        footer a:hover { color: #ffffff; }
     </style>
 </head>
 <body>
 
     <header>
         <a href="index.html" class="logo">Social<span>Kit</span></a>
-        <a href="index.html" class="back-link">← Retour aux outils</a>
+                <div class="header-right">
+            <a href="index.html" class="back-link">← Retour aux outils</a>
+            <div class="lang-switch"><span class="active">FR</span> | <a href="en/polices-bio.html">EN</a></div>
+        </div>
     </header>
 
     <main class="container">
@@ -130,8 +142,12 @@
   <h3>Pourquoi personnaliser la typographie de son profil ?</h3>
   <p>Utiliser une police d'écriture originale permet de <strong>faire ressortir les mots-clés importants</strong> de votre biographie (votre spécialité, votre offre ou votre appel à l'action) et de capter immédiatement l'attention des nouveaux visiteurs dès les premières secondes sur votre profil.</p>
 </section>
-    <footer>
-        <p>© 2026 SocialKit - Tous droits réservés.</p>
+        <footer>
+        <a href="index.html">Accueil</a>
+        <a href="mentions-legales.html">Mentions Légales</a>
+        <a href="confidentialite.html">Politique de Confidentialité</a>
+        <a href="contact.html">Contact</a>
+        <p style="margin-top: 10px;">© 2026 SocialKit - Tous droits réservés.</p>
     </footer>
 
     <script>
@@ -216,7 +232,7 @@ const item = document.createElement('div');
 item.className = 'font-item';
 const info = document.createElement('div');
 info.className = 'font-info';
-info.innerHTML = '' + style.name + '' + converted + '';
+info.innerHTML = '<div class="font-name">' + style.name + '</div><div class="font-preview">' + converted + '</div>';
 const btn = document.createElement('button');
 btn.className = 'copy-btn';
 btn.textContent = 'Copier';

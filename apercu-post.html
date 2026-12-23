@@ -12,7 +12,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Aperçu de Post LinkedIn, Instagram & Facebook (Simulateur « Voir plus » Gratuit)</title>
 <meta name="description" content="Visualisez gratuitement le rendu exact de vos publications LinkedIn, Instagram, Facebook et X (Twitter) sur mobile avant de publier. Vérifiez où se coupe votre texte avant le bouton « Voir plus » sans inscription.">
-    <style>
+        <link rel="alternate" hreflang="fr" href="https://socialkit-outils.github.io/apercu-post.html" />
+    <link rel="alternate" hreflang="en" href="https://socialkit-outils.github.io/en/apercu-post.html" />
+    <link rel="alternate" hreflang="x-default" href="https://socialkit-outils.github.io/apercu-post.html" />
+<style>
         :root { --primary: #4f46e5; --primary-hover: #4338ca; --bg: #f8fafc; --card-bg: #ffffff; --text: #1e293b; --text-muted: #64748b; --border: #e2e8f0; --success: #10b981; --danger: #ef4444; }
         * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
         body { background-color: var(--bg); color: var(--text); line-height: 1.6; }
@@ -20,6 +23,10 @@
         .logo { font-size: 1.5rem; font-weight: 800; color: var(--primary); text-decoration: none; }
         .logo span { color: var(--text); }
         .back-link { text-decoration: none; color: var(--text-muted); font-weight: 600; font-size: 0.95rem; }
+        .header-right { display: flex; align-items: center; gap: 1.2rem; }
+        .lang-switch { font-size: 0.85rem; font-weight: 700; color: var(--text-muted); border: 1px solid var(--border); padding: 0.3rem 0.6rem; border-radius: 6px; }
+        .lang-switch a { text-decoration: none; color: var(--text-muted); }
+        .lang-switch span.active { color: var(--primary); }
         .container { max-width: 1000px; margin: 2rem auto; padding: 0 5%; }
         .tool-header { text-align: center; margin-bottom: 1.5rem; }
         .tool-header h1 { font-size: 1.9rem; margin-bottom: 0.5rem; }
@@ -63,12 +70,17 @@
         .article-box p, .article-box li { color: var(--text-muted); margin-bottom: 0.8rem; }
         .article-box ul { padding-left: 1.5rem; }
         footer { background: #0f172a; color: #cbd5e1; padding: 2rem 5%; text-align: center; font-size: 0.9rem; }
+        footer a { color: #94a3b8; text-decoration: none; margin: 0 10px; }
+        footer a:hover { color: #ffffff; }
     </style>
 </head>
 <body>
-    <header>
+        <header>
         <a href="index.html" class="logo">Social<span>Kit</span></a>
-        <a href="index.html" class="back-link">← Retour aux outils</a>
+        <div class="header-right">
+            <a href="index.html" class="back-link">← Retour aux outils</a>
+            <div class="lang-switch"><span class="active">FR</span> | <a href="en/apercu-post.html">EN</a></div>
+        </div>
     </header>
 
     <main class="container">
@@ -151,7 +163,13 @@ Voici les 3 erreurs qui bloquent votre visibilité :
   <h3>Comment rédiger une accroche qui déclenche le clic sur « Voir plus » ?</h3>
   <p>Utilisez les deux premières lignes visibles pour poser une question directe, annoncer un chiffre concret ou créer une tension narrative, puis laissez un saut de ligne juste avant la coupure pour inciter naturellement le lecteur à déplier la suite de votre publication.</p>
 </section>
-    <footer><p>© 2026 SocialKit - Tous droits réservés.</p></footer>
+        <footer>
+        <a href="index.html">Accueil</a>
+        <a href="mentions-legales.html">Mentions Légales</a>
+        <a href="confidentialite.html">Politique de Confidentialité</a>
+        <a href="contact.html">Contact</a>
+        <p style="margin-top: 10px;">© 2026 SocialKit - Tous droits réservés.</p>
+    </footer>
 
     <script>
         let currentPlatform = 'linkedin';

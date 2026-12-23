@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="fr">
-<head>
+    <head>
     <script src="https://quge5.com/88/tag.min.js" data-zone="320300" async data-cfasync="false"></script>
     <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-K3687G2H"></script>
 <script>
@@ -12,7 +12,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>SocialKit — 10 Outils Gratuits et Sans Inscription pour Créateurs & Community Managers</title>
 <meta name="description" content="Boîte à outils 100 % gratuite et sans inscription pour TikTok, Instagram, YouTube, LinkedIn et WhatsApp : simulateur de revenus, aperçu de post mobile, taux d'engagement, miniatures HD et polices bio.">
-    <style>
+       <link rel="alternate" hreflang="fr" href="https://socialkit-outils.github.io/" />
+    <link rel="alternate" hreflang="en" href="https://socialkit-outils.github.io/en/" />
+    <link rel="alternate" hreflang="x-default" href="https://socialkit-outils.github.io/" />
+ <style>
         :root {
             --primary: #4f46e5;
             --primary-hover: #4338ca;
@@ -61,14 +64,23 @@
         .footer-links { margin-bottom: 1rem; display: flex; justify-content: center; gap: 1.5rem; flex-wrap: wrap; }
         .footer-links a { color: #94a3b8; text-decoration: none; }
         .footer-links a:hover { color: #ffffff; }
+        nav { display: flex; align-items: center; gap: 1rem; }
+        .lang-switch { display: inline-flex; gap: 4px; background: #f1f5f9; padding: 3px; border-radius: 8px; border: 1px solid var(--border); }
+        .lang-switch a, .lang-switch span { padding: 3px 8px; font-size: 0.8rem; font-weight: 700; border-radius: 6px; text-decoration: none; }
+        .lang-switch .active { background: var(--primary); color: #ffffff; }
+        .lang-switch a { color: var(--text-muted); }
     </style>
 </head>
 <body>
 
     <header>
         <a href="index.html" class="logo">Social<span>Kit</span></a>
-        <nav>
+                <nav>
             <a href="#outils" style="text-decoration:none; color:var(--text); font-weight:600;">Tous les outils</a>
+            <div class="lang-switch" aria-label="Choisir la langue">
+                <span class="active">FR</span>
+                <a href="en/index.html">EN</a>
+            </div>
         </nav>
     </header>
 
