@@ -143,7 +143,7 @@
 
         currentVideoId = videoId;
         errorMsg.style.display = 'none';
-                const img = document.getElementById('thumbPreview');
+          const img = document.getElementById('thumbPreview');
         const base = 'https://img.youtube.com/vi/';
         img.onload = function() {
             if (this.naturalWidth === 120 && this.src.includes('maxresdefault.jpg')) {
@@ -153,8 +153,7 @@
         img.onerror = function() {
             this.src = base + videoId + '/hqdefault.jpg';
         };
-        img.src = base + videoId + '/maxresdefault.jpg';
-        };
+              img.src = base + videoId + '/maxresdefault.jpg';
         previewArea.style.display = 'block';
     }
 
